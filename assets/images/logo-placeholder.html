@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Logo Placeholder Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+        .logo-container {
+            background: #3a5a40;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+            margin: 10px;
+        }
+        .logo-text {
+            color: white;
+            font-family: 'Kalam', cursive;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .instructions {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            max-width: 600px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Dulag CCS Logo Preview</h1>
+    
+    <div class="logo-container">
+        <div class="logo-text">🌿 Dulag CCS</div>
+    </div>
+    
+    <div class="instructions">
+        <h2>How to Add Your Logo:</h2>
+        <ol>
+            <li>Create or obtain a logo image (PNG, JPG, or SVG)</li>
+            <li>Resize it to approximately 100x100 pixels</li>
+            <li>Save it as <code>logo.png</code></li>
+            <li>Place it in the <code>assets/images/</code> directory</li>
+            <li>The system will automatically use your logo instead of the emoji</li>
+        </ol>
+        
+        <h3>Logo Requirements:</h3>
+        <ul>
+            <li><strong>Format:</strong> PNG (preferred), JPG, or SVG</li>
+            <li><strong>Size:</strong> 100x100px or similar square ratio</li>
+            <li><strong>Background:</strong> Transparent or white</li>
+            <li><strong>File Size:</strong> Under 50KB</li>
+        </ul>
+        
+        <h3>Current Behavior:</h3>
+        <p>The header will show your logo image if available, or fall back to the 🌿 emoji if the image is not found or fails to load.</p>
+    </div>
+</body>
+</html>
+
+

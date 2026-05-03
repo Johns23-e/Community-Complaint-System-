@@ -1,0 +1,10 @@
+# Prevent direct access to uploaded files
+Order Deny,Allow
+Deny from all
+
+# Allow access only to specific file types
+<FilesMatch "\.(jpg|jpeg|png|gif|pdf|doc|docx)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+

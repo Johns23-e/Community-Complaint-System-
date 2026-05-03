@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logo Test - Community Complaint System</title>
+  <link rel="stylesheet" href="assets/css/style.css?v=<?php echo time(); ?>" />
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #f0f0f0;
+    }
+    .test-container {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Logo Test Page</h1>
+  
+  <div class="test-container">
+    <h2>Current Header (with your DULAG.jpg logo):</h2>
+    <header class="navbar">
+      <div class="logo">
+        <img src="assets/images/DULAG.jpg" alt="Dulag Logo" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+        <span class="logo-emoji">🌿</span>
+        <span class="logo-text">Dulag CCS</span>
+      </div>
+      <nav class="nav-links">
+        <a href="index.php">Home</a>
+        <a href="announcements.php">Announcements</a>
+        <a href="review.php" class="review-btn">Review</a>
+        <a href="login.php" class="login-btn">Admin</a>
+      </nav>
+    </header>
+  </div>
+  
+  <div class="test-container">
+    <h2>Logo Styling Applied:</h2>
+    <ul>
+      <li>✅ <strong>Shape:</strong> Perfect circle (border-radius: 50%)</li>
+      <li>✅ <strong>Size:</strong> 50x50px (desktop), 42x42px (tablet), 36x36px (mobile)</li>
+      <li>✅ <strong>Border:</strong> 2px semi-transparent white border</li>
+      <li>✅ <strong>Object-fit:</strong> cover (fills circle completely)</li>
+    </ul>
+  </div>
+  
+  <div class="test-container">
+    <h2>If you don't see changes:</h2>
+    <ol>
+      <li><strong>Hard refresh:</strong> Press Ctrl+F5 (Windows) or Cmd+Shift+R (Mac)</li>
+      <li><strong>Clear browser cache:</strong> Go to browser settings and clear cache</li>
+      <li><strong>Check file exists:</strong> Make sure DULAG.jpg is in assets/images/ folder</li>
+      <li><strong>Check console:</strong> Press F12 and look for any errors</li>
+    </ol>
+  </div>
+  
+  <div class="test-container">
+    <h2>Fallback Test (if logo fails to load):</h2>
+    <header class="navbar">
+      <div class="logo">
+        <img src="assets/images/nonexistent.jpg" alt="Dulag Logo" class="logo-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+        <span class="logo-emoji">🌿</span>
+        <span class="logo-text">Dulag CCS</span>
+      </div>
+    </header>
+    <p><em>Above should show the 🌿 emoji if the logo image fails to load.</em></p>
+  </div>
+</body>
+</html>

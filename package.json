@@ -1,0 +1,57 @@
+{
+  "name": "dulag-community-complaint-system",
+  "version": "1.0.0",
+  "description": "Community Complaint System for Dulag, Leyte",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build-win": "electron-builder --win",
+    "build-mac": "electron-builder --mac",
+    "build-linux": "electron-builder --linux",
+    "dist": "electron-builder --publish=never"
+  },
+  "keywords": [
+    "community",
+    "complaint",
+    "system",
+    "dulag",
+    "leyte",
+    "government"
+  ],
+  "author": "Dulag Municipal Government",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^22.0.0",
+    "electron-builder": "^23.0.0"
+  },
+  "build": {
+    "appId": "com.dulag.ccs",
+    "productName": "Dulag Community Complaint System",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!node_modules",
+      "!dist",
+      "!*.md"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/images/logo-256.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "assets/images/logo-256.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/images/logo-256.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

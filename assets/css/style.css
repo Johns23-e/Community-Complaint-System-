@@ -1,0 +1,295 @@
+/* ======= BAMBOO-INSPIRED COLOR PALETTE ======= */
+:root {
+  --bamboo-green: #3a5a40;
+  --light-green: #a3b18a;
+  --beige: #dad7cd;
+  --white: #ffffff;
+  --dark-text: #1a1a1a;
+}
+
+/* ======= BASE ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  background-color: var(--beige);
+  color: var(--dark-text);
+  overflow-x: hidden;
+}
+
+/* ======= NAVBAR ======= */
+.navbar {
+  background-color: var(--bamboo-green);
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 3rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo {
+  font-family: 'Kalam', cursive;
+  font-size: 1.8rem;
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-image {
+  height: 50px !important;
+  width: 50px !important;
+  object-fit: cover !important;
+  border-radius: 50% !important;
+  border: 2px solid rgba(255, 255, 255, 0.3) !important;
+  display: block !important;
+}
+
+.logo-emoji {
+  font-size: 1.5rem;
+  display: none; /* Hidden by default, shown if image fails to load */
+}
+
+.logo-text {
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.nav-links a {
+  color: var(--white);
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--light-green);
+}
+
+.login-btn {
+  background-color: var(--light-green);
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: var(--bamboo-green);
+}
+
+.review-btn {
+  background-color: #ffc107;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: #212529;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.review-btn:hover {
+  background-color: #e0a800;
+  color: #212529;
+}
+
+/* Mobile Menu */
+.menu-toggle {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* ======= HERO SECTION ======= */
+.hero {
+  background: linear-gradient(to right, var(--bamboo-green), #588157);
+  color: var(--white);
+  padding: 6rem 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: 'Kalam', cursive;
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  max-width: 700px;
+  margin-inline: auto;
+}
+
+.hero-buttons a {
+  text-decoration: none;
+  margin: 0 10px;
+  padding: 12px 24px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.btn-primary {
+  background-color: var(--light-green);
+  color: var(--bamboo-green);
+}
+
+.btn-primary:hover {
+  background-color: #cfe1b9;
+}
+
+.btn-dark {
+  background-color: #283618;
+  color: var(--white);
+}
+
+.btn-dark:hover {
+  background-color: #1f2d16;
+}
+
+/* ======= ABOUT SECTION ======= */
+.about {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: var(--white);
+}
+
+.about h2 {
+  font-family: 'Kalam', cursive;
+  color: var(--bamboo-green);
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.about p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* ======= CONTACT ======= */
+.contact {
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: var(--white);
+}
+
+.contact h2 {
+  font-family: 'Kalam', cursive;
+  color: var(--bamboo-green);
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+/* ======= FOOTER ======= */
+footer {
+  background-color: var(--bamboo-green);
+  color: var(--white);
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 0.9rem;
+}
+
+/* ======= RESPONSIVE DESIGN ======= */
+@media (max-width: 1024px) {
+  .navbar {
+    padding: 1rem 1.5rem;
+  }
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar .logo {
+    font-size: 1.5rem;
+  }
+  
+  .logo-image {
+    height: 42px !important;
+    width: 42px !important;
+  }
+  
+  .logo-emoji {
+    font-size: 1.3rem;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background-color: var(--bamboo-green);
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+    padding: 1rem 0;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    margin: 0.8rem 0;
+  }
+
+  .menu-toggle {
+    display: block;
+    color: var(--white);
+  }
+
+  .hero {
+    padding: 4rem 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero-buttons a {
+    margin: 8px;
+    width: 80%;
+  }
+
+  .about p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .navbar .logo {
+    font-size: 1.4rem;
+  }
+  
+  .logo-image {
+    height: 36px !important;
+    width: 36px !important;
+  }
+  
+  .logo-emoji {
+    font-size: 1.1rem;
+  }
+
+  .btn-primary, .btn-dark {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+}

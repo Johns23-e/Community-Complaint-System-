@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "80:80"
+    environment:
+      - MYSQL_HOST=db
+      - MYSQL_DATABASE=community_complaint_system
+      - MYSQL_USER=ccs_user
+      - MYSQL_PASSWORD=ccs_password
+    volumes:
+      - ./assets/uploads:/var/www/html/assets/uploads
+      - ./includes/config.php:/var/www/html/includes/config.php
+    depends_on:
+      - db
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.0
+    environment:
+      - MYSQL_ROOT_PASSWORD=root_password
+      - MYSQL_DATABASE=community_complaint_system
+      - MYSQL_USER=ccs_user
+      - MYSQL_PASSWORD=ccs_password
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./database/community_db.sql:/docker-entrypoint-initdb.d/community_db.sql
+    ports:
+      - "3306:3306"
+    restart: unless-stopped
+
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    environment:
+      - PMA_HOST=db
+      - PMA_USER=ccs_user
+      - PMA_PASSWORD=ccs_password
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    restart: unless-stopped
+
+volumes:
+  db_data:
